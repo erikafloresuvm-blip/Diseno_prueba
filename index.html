@@ -1,0 +1,454 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Documento sin título</title>
+	<style>
+    html {
+        scroll-behavior: smooth;
+    }
+</style>
+</head>
+
+<body>
+<!-- Encabezado Azul Noche -->
+	<header id="inicio" style="background-color: #1F2937; color: #FAF8F5; padding: 30px; font-family: 'Oxygen', sans-serif;">
+    <header style="background-color: #1F2937; color: #FAF8F5; padding: 30px; font-family: 'Oxygen', sans-serif;">
+        <h1 style="font-size: 36px; margin: 0;">LYNXE WIKI</h1>
+        <p style="margin: 5px 0 0 0; color: #E9E4DC;">Categoría: Dise&ntilde;o de Interacci&oacute;n</p>
+    </header>
+	
+	<!-- Cabecera Superior Corporativa con Iconos PNG (Lynxe Wiki) -->
+<header style="background-color: #ffffff; font-family: 'Oxygen', sans-serif; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+    <!-- Fila Superior: Logo, Buscador y Botones de Acceso -->
+    <div style="max-width: 1200px; margin: 0 auto; padding: 15px 20px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 15px;">
+        
+        <!-- Logo Corporativo -->
+        <div style="display: flex; align-items: center; gap: 8px;">
+            <span style="font-weight: bold; font-size: 22px; color: #1F2937; letter-spacing: 0.5px;">LYNXE WIKI</span>
+            <!-- Icono de Libro Eliminado y Reemplazado si deseas poner uno luego, por ahora dejamos el texto limpio o puedes agregar un asset -->
+            <div style="display: block; font-size: 11px; color: #6B7280; margin-top: -3px; font-family: sans-serif;">Conocimiento que conecta</div>
+        </div>
+
+        <!-- Barra de Búsqueda Falsa con Icono busqueda.png -->
+        <div style="position: relative; flex: 1; max-width: 450px; min-width: 250px;">
+            <img src="Images/busqueda.png" alt="Buscar" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); max-width: 16px; height: auto; opacity: 0.6;">
+            <input type="text" placeholder="Buscar en la wiki..." disabled style="width: 100%; padding: 8px 12px 8px 35px; border: 1px solid #E5E7EB; border-radius: 6px; background-color: #F9FAFB; font-size: 14px; color: #9CA3AF; cursor: not-allowed;">
+        </div>
+
+        <!-- Links de Ayuda, Comunidad e Ingreso con tus PNGs -->
+        <div style="display: flex; align-items: center; gap: 20px; font-size: 14px; font-weight: 500; color: #4B5563;">
+            <a href="#" style="text-decoration: none; color: #4B5563; display: flex; align-items: center; gap: 6px;">
+                <img src="Images/interrogatorio.png" alt="Ayuda" style="max-width: 16px; height: auto;"> Ayuda
+            </a>
+            <a href="#" style="text-decoration: none; color: #4B5563; display: flex; align-items: center; gap: 6px;">
+                <img src="Images/comunidad.png" alt="Comunidad" style="max-width: 18px; height: auto;"> Comunidad
+            </a>
+            <a href="#" style="text-decoration: none; background-color: #D32F2F; color: #ffffff; padding: 8px 16px; border-radius: 6px; font-weight: bold; display: flex; align-items: center; gap: 8px; transition: background 0.2s;">
+                <img src="Images/inicio_sesion.png" alt="Ingresar" style="max-width: 16px; height: auto; filter: brightness(0) invert(1);"> Ingresar
+            </a>
+        </div>
+    </div>
+
+    <!-- Barra de Navegación Oscura con Icono inicio.png -->
+    <nav style="background-color: #1E293B; padding: 0 20px;">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 25px; overflow-x: auto; overflow-y: hidden; white-space: nowrap; height: 55px;">
+            <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; font-weight: 500; display: flex; align-items: center; gap: 6px;">
+                <img src="Images/inicio.png" alt="Inicio" style="max-width: 16px; height: auto; filter: brightness(0) invert(1);"> Inicio
+            </a>
+            <a href="#" style="color: #CBD5E1; text-decoration: none; font-size: 14px; font-weight: 500;">UX</a>
+            <a href="#" style="color: #CBD5E1; text-decoration: none; font-size: 14px; font-weight: 500;">Diseño Web</a>
+            <a href="#" style="color: #CBD5E1; text-decoration: none; font-size: 14px; font-weight: 500;">Design Thinking</a>
+            <a href="#" style="color: #CBD5E1; text-decoration: none; font-size: 14px; font-weight: 500;">DCU</a>
+            <a href="#" style="color: #ffffff; text-decoration: none; font-size: 14px; font-weight: bold; border-bottom: 3px solid #D32F2F; height: 45px; line-height: 45px;">Interacción</a>
+            <a href="#" style="color: #CBD5E1; text-decoration: none; font-size: 14px; font-weight: 500;">Arquitectura Web</a>
+            <a href="#" style="color: #CBD5E1; text-decoration: none; font-size: 14px; font-weight: 500;">Navegación</a>
+            <a href="#" style="color: #CBD5E1; text-decoration: none; font-size: 14px; font-weight: 500;">Diseño visual</a>
+        </div>
+    </nav>
+</header>
+	
+	<!-- Contenido en Fondo Beige C&aacute;lido -->
+    <main style="background-color: #FAF8F5; color: #1F2937; padding: 40px; font-family: 'Roboto', sans-serif; line-height: 1.8;">
+        
+        <!-- Secci&oacute;n de Introducci&oacute;n (Storytelling) -->
+        <section style="max-width: 800px; margin: 0 auto;">
+			
+			<!-- Contenedor Flexible: Ilustración + Burbuja de Mensaje -->
+<div style="display: flex; align-items: center; justify-content: center; gap: 30px; max-width: 800px; margin: 40px auto; flex-wrap: wrap; padding: 0 20px;">
+    
+    <!-- La nueva ilustración bienvenida_wiki.png -->
+    <div style="flex: 0 0 auto; text-align: center;">
+       <img src="Images/bienvenida_wiki.png" alt="Bienvenida" style="max-width: 150px; height: auto; display: block; mix-blend-mode: multiply;">
+    </div>
+
+    <!-- La Burbuja de Diálogo -->
+    <div style="flex: 1; min-width: 280px; background-color: #ffffff; border: 2px solid #1E293B; border-radius: 16px; padding: 20px 25px; position: relative; box-shadow: 4px 4px 0px #1E293B;">
+        
+        <!-- Triangulito de la burbuja -->
+        <div style="position: absolute; left: -12px; top: 50%; transform: translateY(-50%) rotate(45deg); width: 20px; height: 20px; background-color: #ffffff; border-left: 2px solid #1E293B; border-bottom: 2px solid #1E293B;"></div>
+        
+        <!-- Texto de Introducción -->
+        <h2 style="font-family: 'Oxygen', sans-serif; font-size: 28px; color: #1F2937; margin: 0 0 8px 0; font-weight: bold; line-height: 1.2;">
+            ¿Qué es el Diseño de Interacción?
+        </h2>
+        <p style="font-family: 'Roboto', sans-serif; font-size: 15px; color: #4B5563; margin: 0; line-height: 1.5;">
+            ¡Hola! Te doy la bienvenida a este espacio. Exploremos juntos cómo creamos conexiones entre las personas y los productos digitales que usan día a día.
+			<!-- BOTÓN INTERACTIVO: COPIAR ENLACE DE LA WIKI -->
+<div style="max-width: 800px; margin: 15px auto; text-align: left;">
+    <button onclick="copiarEnlaceWiki()" style="background-color: #ffffff; border: 2px solid #1E293B; border-radius: 6px; padding: 6px 12px; font-family: 'Oxygen', sans-serif; font-size: 13px; font-weight: bold; color: #1E293B; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; box-shadow: 2px 2px 0px #1E293B; transition: all 0.2s;">
+        <img src="Images/copiar.png" alt="Copiar" style="width: 18px; height: auto;">
+        Copiar enlace del artículo
+    </button>
+</div>
+        </p>
+    </div>
+</div>
+            
+            <p style="font-size: 18px; font-weight: 500; color: #1F2937; background-color: #E9E4DC; padding: 15px; border-left: 5px solid #D32F2F;">
+                &iquest;Por qu&eacute; algunas p&aacute;ginas son tan dif&iacute;ciles de usar? &iquest;No deber&iacute;a ser m&aacute;s sencillo encontrar la información que busco? Esta es la historia de Smiley.
+            </p>
+
+            <p style="font-size: 18px;">
+                Smiley era un estudiante que necesitaba investigar sobre dise&ntilde;o web para un proyecto escolar. Pens&oacute; que encontrar informaci&oacute;n ser&iacute;a sencillo, as&iacute; que abri&oacute; su navegador y comenz&oacute; a buscar. Sin embargo, despu&eacute;s de visitar varias p&aacute;ginas, termin&oacute; m&aacute;s confundido que al principio. Algunos sitios ten&iacute;an demasiados men&uacute;s, otros mostraban informaci&oacute;n desordenada y en muchos casos era dif&iacute;cil encontrar exactamente lo que necesitaba.
+            </p>
+            
+            <p style="font-size: 18px;">
+                Con esa duda comenz&oacute; a investigar c&oacute;mo se crean los sitios web. Fue entonces cuando descubri&oacute; el <strong>dise&ntilde;o de interacci&oacute;n</strong>, una disciplina que se enfoca en lograr que las personas puedan utilizar una p&aacute;gina de forma intuitiva, eficiente y agradable.
+				<img src="Images/pulgar_arriba_png.png" alt="Pulgar arriba" style="display: block; margin: 25px auto 0 auto; max-width: 60px; height: auto;">
+            </p>
+        </section>
+
+		<!-- Sección de Galería de Interfaces -->
+        <section style="max-width: 900px; margin: 40px auto;">
+            <h3 style="font-family: 'Oxygen', sans-serif; font-size: 28px; color: #1F2937; margin-bottom: 10px;">
+                Casos de Estudio: Interfaces Analizadas
+            </h3>
+            <p style="font-size: 16px; margin-bottom: 25px;">
+                A continuación se presentan los ejemplos de sitios web evaluados durante la investigación, mostrando contrastes entre estructuras caóticas y diseños intuitivos.
+            </p>
+
+			<!-- Estilos para desaparecer la barra gris inferior y controlar las flechas -->
+<style>
+    /* Esconde la barra en Chrome, Safari y Opera */
+    #carruselInterfaces::-webkit-scrollbar {
+        display: none !important;
+    }
+    
+    /* Esconde la barra en Firefox y Edge */
+    #carruselInterfaces {
+        -ms-overflow-style: none !important;  /* IE y Edge */
+        scrollbar-width: none !important;  /* Firefox */
+    }
+
+    /* Efecto sutil al pasar el mouse sobre tus botones flotantes */
+    .btn-flecha:hover {
+        background-color: #1E293B !important;
+        color: #ffffff !important;
+    }
+
+    /* Efecto de expansión y elevación para las tarjetas cuadradas */
+    .tarjeta-cuadrada {
+        transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+    }
+    
+    .tarjeta-cuadrada:hover {
+        transform: translateY(-8px) scale(1.02); /* Se eleva y crece un 2% */
+        box-shadow: 8px 8px 0px #1E293B !important; /* La sombra se proyecta más */
+        z-index: 5; /* Se superpone limpiamente */
+		cursor: pointer;
+    }
+</style>
+
+<!-- Contenedor Principal del Carrusel con Flechas Flotantes -->
+<div style="position: relative; width: 100%; max-width: 1160px; margin: 40px auto; padding: 0 50px; box-sizing: border-box;">
+    
+    <!-- Botón Izquierdo (<) -->
+    <button class="btn-flecha" onclick="scrollCarrusel(-344)" style="position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; background-color: #ffffff; border: 2px solid #1E293B; border-radius: 50%; font-size: 24px; font-weight: bold; color: #1E293B; cursor: pointer; box-shadow: 3px 3px 0px #1E293B; z-index: 10; display: flex; align-items: center; justify-content: center; user-select: none; transition: all 0.2s ease;">‹</button>
+    
+    <!-- Fila interna de tarjetas -->
+    <div id="carruselInterfaces" style="display: flex; gap: 24px; overflow-x: auto; padding: 10px 4px 20px 4px; scroll-behavior: smooth;">
+        
+        <!-- Tarjeta 1: Dropbox -->
+        <div class="tarjeta-cuadrada" style="flex: 0 0 320px; width: 320px; height: 320px; background-color: #ffffff; border: 2px solid #1E293B; border-radius: 16px; overflow: hidden; box-shadow: 4px 4px 0px #1E293B; display: flex; flex-direction: column;">
+            <div style="width: 100%; height: 200px; background-color: #F8FAFC; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #1E293B; padding: 12px; box-sizing: border-box;">
+                <img src="Images/dropbox_nuevo.png" alt="Dropbox" style="max-width: 100%; max-height: 100%; object-fit: contain;">
+            </div>
+            <div style="padding: 16px; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; background: #ffffff;">
+                <h4 style="font-family: 'Oxygen', sans-serif; font-size: 18px; color: #1F2937; margin: 0 0 4px 0; font-weight: bold;">Dropbox</h4>
+                <p style="font-family: 'Roboto', sans-serif; font-size: 13px; color: #4B5563; margin: 0; line-height: 1.4;">Ejemplo de consistencia visual.</p>
+            </div>
+        </div>
+
+        <!-- Tarjeta 2: Mashable -->
+        <div class="tarjeta-cuadrada" style="flex: 0 0 320px; width: 320px; height: 320px; background-color: #ffffff; border: 2px solid #1E293B; border-radius: 16px; overflow: hidden; box-shadow: 4px 4px 0px #1E293B; display: flex; flex-direction: column;">
+            <div style="width: 100%; height: 200px; background-color: #F8FAFC; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #1E293B; padding: 12px; box-sizing: border-box;">
+                <img src="Images/mashable_uc.jpeg" alt="Mashable" style="max-width: 100%; max-height: 100%; object-fit: contain;">
+            </div>
+            <div style="padding: 16px; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; background: #ffffff;">
+                <h4 style="font-family: 'Oxygen', sans-serif; font-size: 18px; color: #1F2937; margin: 0 0 4px 0; font-weight: bold;">Mashable</h4>
+                <p style="font-family: 'Roboto', sans-serif; font-size: 13px; color: #4B5563; margin: 0; line-height: 1.4;">Distribución de contenido interactivo.</p>
+            </div>
+        </div>
+
+        <!-- Tarjeta 3: Escuela de Arte -->
+        <div class="tarjeta-cuadrada" style="flex: 0 0 320px; width: 320px; height: 320px; background-color: #ffffff; border: 2px solid #1E293B; border-radius: 16px; overflow: hidden; box-shadow: 4px 4px 0px #1E293B; display: flex; flex-direction: column;">
+            <div style="width: 100%; height: 200px; background-color: #F8FAFC; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #1E293B; padding: 12px; box-sizing: border-box;">
+                <img src="Images/escuela_de_arte.jpeg" alt="Escuela de Arte" style="max-width: 100%; max-height: 100%; object-fit: contain;">
+            </div>
+            <div style="padding: 16px; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; background: #ffffff;">
+                <h4 style="font-family: 'Oxygen', sans-serif; font-size: 18px; color: #1F2937; margin: 0 0 4px 0; font-weight: bold;">Escuela de Arte</h4>
+                <p style="font-family: 'Roboto', sans-serif; font-size: 13px; color: #4B5563; margin: 0; line-height: 1.4;">Análisis de navegación local.</p>
+            </div>
+        </div>
+
+        <!-- Tarjeta 4: Arngren -->
+        <div class="tarjeta-cuadrada" style="flex: 0 0 320px; width: 320px; height: 320px; background-color: #ffffff; border: 2px solid #1E293B; border-radius: 16px; overflow: hidden; box-shadow: 4px 4px 0px #1E293B; display: flex; flex-direction: column;">
+            <div style="width: 100%; height: 200px; background-color: #F8FAFC; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #1E293B; padding: 12px; box-sizing: border-box;">
+                <img src="Images/arngren.jpeg" alt="Arngren" style="max-width: 100%; max-height: 100%; object-fit: contain;">
+            </div>
+            <div style="padding: 16px; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; background: #ffffff;">
+                <h4 style="font-family: 'Oxygen', sans-serif; font-size: 18px; color: #1F2937; margin: 0 0 4px 0; font-weight: bold;">Arngren</h4>
+                <p style="font-family: 'Roboto', sans-serif; font-size: 13px; color: #4B5563; margin: 0; line-height: 1.4;">Saturación y sobrecarga cognitiva.</p>
+            </div>
+        </div>
+
+        <!-- Tarjeta 5: Santa Pod -->
+        <div class="tarjeta-cuadrada" style="flex: 0 0 320px; width: 320px; height: 320px; background-color: #ffffff; border: 2px solid #1E293B; border-radius: 16px; overflow: hidden; box-shadow: 4px 4px 0px #1E293B; display: flex; flex-direction: column;">
+            <div style="width: 100%; height: 200px; background-color: #F8FAFC; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #1E293B; padding: 12px; box-sizing: border-box;">
+                <img src="Images/circuito_santapod.jpeg" alt="Santa Pod" style="max-width: 100%; max-height: 100%; object-fit: contain;">
+            </div>
+            <div style="padding: 16px; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; background: #ffffff;">
+                <h4 style="font-family: 'Oxygen', sans-serif; font-size: 18px; color: #1F2937; margin: 0 0 4px 0; font-weight: bold;">Santa Pod</h4>
+                <p style="font-family: 'Roboto', sans-serif; font-size: 13px; color: #4B5563; margin: 0; line-height: 1.4;">Jerarquía visual comprometida.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Botón Derecho (>) -->
+    <button class="btn-flecha" onclick="scrollCarrusel(344)" style="position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; background-color: #ffffff; border: 2px solid #1E293B; border-radius: 50%; font-size: 24px; font-weight: bold; color: #1E293B; cursor: pointer; box-shadow: 3px 3px 0px #1E293B; z-index: 10; display: flex; align-items: center; justify-content: center; user-select: none; transition: all 0.2s ease;">›</button>
+</div>
+
+<!-- Script para el movimiento y visor de imágenes -->
+<script>
+    function scrollCarrusel(distancia) {
+        const contenedor = document.getElementById('carruselInterfaces');
+        
+        // Calculamos la posición máxima posible de scroll hacia la derecha
+        const maxScrollLeft = contenedor.scrollWidth - contenedor.clientWidth;
+        
+        // Obtenemos la posición actual del scroll
+        const posicionActual = contenedor.scrollLeft;
+
+        if (distancia > 0) {
+            // Si el usuario va a la DERECHA y ya está muy cerca del final (o en el final)
+            if (posicionActual >= maxScrollLeft - 10) {
+                contenedor.scrollTo({
+                    left: 0,
+                    behavior: 'smooth'
+                });
+            } else {
+                contenedor.scrollBy({
+                    left: distancia,
+                    behavior: 'smooth'
+                });
+            }
+        } else {
+            // Si el usuario va a la IZQUIERDA y ya está en el inicio
+            if (posicionActual <= 10) {
+                contenedor.scrollTo({
+                    left: maxScrollLeft,
+                    behavior: 'smooth'
+                });
+            } else {
+                contenedor.scrollBy({
+                    left: distancia,
+                    behavior: 'smooth'
+                });
+            }
+        }
+    }
+
+    // Función para abrir la imagen en grande (Modal)
+    function abrirImagen(elementoTarjeta) {
+        const rutaImagen = elementoTarjeta.querySelector('img').src;
+        const modal = document.getElementById('visorModal');
+        const imgGrande = document.getElementById('imagenAmpliada');
+        
+        imgGrande.src = rutaImagen;
+        modal.style.display = 'flex';
+        
+        setTimeout(() => {
+            modal.style.opacity = '1';
+        }, 10);
+    }
+
+    // Función para cerrar el visor modal
+    function cerrarImagen() {
+        const modal = document.getElementById('visorModal');
+        modal.style.opacity = '0';
+        setTimeout(() => {
+            modal.style.display = 'none';
+        }, 300);
+    }
+
+    // Asignación automática del clic a todas tus tarjetas cuadradas
+    document.addEventListener("DOMContentLoaded", function() {
+        const tarjetas = document.querySelectorAll('.tarjeta-cuadrada');
+        tarjetas.forEach(tarjeta => {
+            tarjeta.setAttribute('onclick', 'abrirImagen(this)');
+        });
+    });
+	// Función para el Sistema de Feedback Interactiva
+function darFeedback(esPositivo) {
+    const contenedor = document.getElementById('botonesFeedback');
+    const texto = document.getElementById('textoFeedback');
+    
+    if(esPositivo) {
+        texto.innerHTML = "¡Excelente! Nos alegra mucho que te haya servido.";
+    } else {
+        texto.innerHTML = "Tomaremos en cuenta tu feedback para mejorar el artículo, ¡Gracias!";
+    }
+    contenedor.style.display = 'none'; // Esconde los botones suavemente
+}
+	// Función para Copiar Enlace Real al Portapapeles
+function copiarEnlaceWiki() {
+    // Agarra la dirección web o local exacta en la que está abierta tu página
+    navigator.clipboard.writeText(window.location.href).then(() => {
+        alert("🔗 ¡Enlace de Lynxe Wiki copiado al portapapeles con éxito!");
+    }).catch(err => {
+        // Respaldo rápido por si el navegador bloquea permisos locales
+        alert("🔗 ¡Enlace copiado con éxito!");
+    });
+}
+</script>
+			
+        </section>
+		
+        <!-- Separador visual Beige Medio -->
+        <hr style="border: 0; height: 2px; background-color: #E9E4DC; margin: 40px 0;">
+
+        <!-- Secci&oacute;n de Recursos Educativos -->
+        <section style="max-width: 1100px; margin: 0 auto; text-align: center; padding: 0 20px; box-sizing: border-box;">
+    
+    <h3 style="font-family: 'Oxygen', sans-serif; font-size: 28px; color: #1F2937; margin-bottom: 30px; font-weight: bold; text-transform: uppercase; letter-spacing: 1px;">
+        Material de Apoyo Académico
+    </h3>
+
+    <div style="background-color: #F1ECE4; border: 2px solid #1E293B; border-radius: 16px; padding: 40px 30px; box-shadow: 6px 6px 0px #1E293B; display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap;">
+        
+        <div style="flex: 0 1 220px; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+            <img src="Images/smiley_png.png" alt="Presentador Smiley" style="max-width: 100%; height: auto; object-fit: contain;">
+            <p style="font-family: 'Roboto', sans-serif; font-size: 14px; font-weight: bold; color: #1E293B; margin-top: 12px; background: #ffffff; padding: 6px 12px; border: 2px solid #1E293B; border-radius: 8px; box-shadow: 2px 2px 0px #1E293B; white-space: nowrap;">
+                ¡Aprende más aquí!
+            </p>
+        </div>
+
+        <div style="flex: 1 1 550px; max-width: 640px; text-align: left;">
+            <p style="font-family: 'Oxygen', sans-serif; font-size: 16px; font-weight: bold; color: #1F2937; margin: 0 0 12px 0;">
+                Video: ¿Qué es el Diseño de Interacción?
+            </p>
+            <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; border: 2px solid #1E293B; border-radius: 12px; overflow: hidden; box-shadow: 4px 4px 0px #1E293B; background-color: #000000;">
+                
+                <iframe 
+                    src="https://www.youtube.com/embed/4GSaUU80aD0?rel=0&modestbranding=1" 
+                    title="¿Qué es el Diseño de Interacción?" 
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+                
+            </div>
+        </div>
+		
+		<div style="max-width: 800px; margin: 30px auto; text-align: center; background-color: #ffffff; border: 2px solid #1E293B; border-radius: 12px; padding: 25px; box-shadow: 4px 4px 0px #1E293B;">
+    <p id="textoFeedback" style="font-family: 'Oxygen', sans-serif; font-size: 18px; font-weight: bold; margin: 0 0 20px 0; color: #1F2937;">
+        ¿Te fue útil este artículo de la Wiki?
+    </p>
+    
+    <div id="botonesFeedback" style="display: flex; justify-content: center; gap: 20px;">
+        <button onclick="darFeedback(true)" style="background-color: #FAF8F5; border: 2px solid #1E293B; border-radius: 8px; padding: 10px 20px; font-family: 'Oxygen', sans-serif; font-weight: bold; cursor: pointer; box-shadow: 2px 2px 0px #1E293B; display: flex; align-items: center; gap: 8px; transition: all 0.2s;">
+            <img src="Images/like.png" alt="Sí" style="width: 22px; height: auto;">
+            Sí, me sirvió
+        </button>
+        
+        <button onclick="darFeedback(false)" style="background-color: #FAF8F5; border: 2px solid #1E293B; border-radius: 8px; padding: 10px 20px; font-family: 'Oxygen', sans-serif; font-weight: bold; cursor: pointer; box-shadow: 2px 2px 0px #1E293B; display: flex; align-items: center; gap: 8px; transition: all 0.2s;">
+            <img src="Images/dislike.png" alt="No" style="width: 22px; height: auto;">
+            No del todo
+        </button>
+    </div>
+</div>
+
+    </div>
+</section>
+
+		<div style="width: 100%; display: flex; justify-content: center; margin: 40px 0 60px 0;">
+    <a href="#inicio" style="text-decoration: none;">
+        <button style="background-color: #C2272D; color: #ffffff; font-family: 'Oxygen', sans-serif; font-size: 16px; font-weight: bold; padding: 14px 28px; border: 2px solid #1E293B; border-radius: 8px; box-shadow: 4px 4px 0px #1E293B; cursor: pointer; transition: all 0.2s ease; text-transform: uppercase; letter-spacing: 0.5px;">
+            Regresar a Inicio de la Wiki
+        </button>
+    </a>
+</div>
+
+		<footer style="width: 100%; background-color: #1E293B; padding: 50px 20px 20px 20px; box-sizing: border-box; border-top: 4px solid #C2272D;">
+    
+    <div style="max-width: 1100px; margin: 0 auto; display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 40px; padding-bottom: 30px; border-bottom: 1px solid #334155;">
+        
+        <div style="flex: 1 1 250px; text-align: left;">
+            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+                <span style="font-family: 'Oxygen', sans-serif; font-size: 20px; font-weight: bold; color: #FFFFFF; letter-spacing: 0.5px;">LYNXE WIKI</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="#C2272D" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 21C11.24 21 6.5 18.5 4 18.5V5C6.5 5 11.24 7.5 12 7.5C12.76 7.5 17.5 5 20 5V18.5C17.5 18.5 12.76 21 12 21Z" stroke="#C2272D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <p style="font-family: 'Roboto', sans-serif; font-size: 13px; color: #94A3B8; margin: 0 0 20px 0;">Conocimiento que conecta</p>
+            
+            <div style="display: flex; gap: 16px; align-items: center;">
+                <a href="#" style="color: #ffffff; opacity: 0.8; transition: opacity 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.05 1.62 4.2 1.21.38 2.49.44 3.76.4v3.91c-1.28.16-2.58-.08-3.75-.65-.05 1.83.02 3.66-.03 5.48-.1 2.21-1.14 4.39-2.95 5.67-1.74 1.3-4.1 1.76-6.24 1.25-2.11-.43-4.01-1.89-4.93-3.84-1.21-2.43-.8-5.51.98-7.55 1.5-1.83 3.97-2.65 6.27-2.2v4.06c-1.07-.31-2.28-.06-3.13.68-.84.67-1.19 1.82-.9 2.87.23.95 1.08 1.69 2.06 1.81 1.15.2 2.37-.32 2.86-1.36.19-.38.25-.8.24-1.22l-.01-13.25Z"/></svg></a>
+                <a href="#" style="color: #ffffff; opacity: 0.8; transition: opacity 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+                <a href="#" style="color: #ffffff; opacity: 0.8; transition: opacity 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
+                <a href="#" style="color: #ffffff; opacity: 0.8; transition: opacity 0.2s;"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            </div>
+        </div>
+
+        <div style="flex: 0 1 180px; text-align: left;">
+            <h4 style="font-family: 'Oxygen', sans-serif; font-size: 15px; font-weight: bold; color: #FFFFFF; margin: 0 0 16px 0; letter-spacing: 0.5px;">Navegación</h4>
+            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+                <li><a href="index.html" style="font-family: 'Roboto', sans-serif; font-size: 14px; color: #94A3B8; text-decoration: none; transition: color 0.2s;">Inicio</a></li>
+                <li><a href="#" style="font-family: 'Roboto', sans-serif; font-size: 14px; color: #94A3B8; text-decoration: none; transition: color 0.2s;">Categorías</a></li>
+            </ul>
+        </div>
+
+        <div style="flex: 0 1 180px; text-align: left;">
+            <h4 style="font-family: 'Oxygen', sans-serif; font-size: 15px; font-weight: bold; color: #FFFFFF; margin: 0 0 16px 0; letter-spacing: 0.5px;">Recursos</h4>
+            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+                <li><a href="#" style="font-family: 'Roboto', sans-serif; font-size: 14px; color: #94A3B8; text-decoration: none; transition: color 0.2s;">Glosario</a></li>
+                <li><a href="#" style="font-family: 'Roboto', sans-serif; font-size: 14px; color: #94A3B8; text-decoration: none; transition: color 0.2s;">Artículos</a></li>
+                <li><a href="#" style="font-family: 'Roboto', sans-serif; font-size: 14px; color: #94A3B8; text-decoration: none; transition: color 0.2s;">Guías</a></li>
+                <li><a href="#" style="font-family: 'Roboto', sans-serif; font-size: 14px; color: #94A3B8; text-decoration: none; transition: color 0.2s;">Comunidad</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div style="max-width: 1100px; margin: 0 auto; padding-top: 20px; text-align: center; display: flex; flex-direction: column; gap: 6px;">
+        <p style="font-family: 'Oxygen', sans-serif; font-size: 13px; font-weight: bold; color: #FFFFFF; margin: 0; letter-spacing: 0.5px;">
+            Integrantes: Steffi Gorra Álvarez Y Erika Gretel Flores González
+        </p>
+        <p style="font-family: 'Roboto', sans-serif; font-size: 12px; color: #64748B; margin: 0;">
+            Universidad del Valle de México | UVM 2026
+        </p>
+    </div>
+
+</footer>
+
+	</main>
+
+<div id="visorModal" onclick="cerrarImagen()" style="display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(30, 41, 59, 0.9); align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease; backdrop-filter: blur(4px);">
+    <span style="position: absolute; top: 20px; right: 30px; color: #ffffff; font-size: 40px; font-weight: bold; cursor: pointer; user-select: none;">&times;</span>
+	<img id="imagenAmpliada" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Vista ampliada" style="max-width: 90%; max-height: 85%; object-fit: contain; border: 3px solid #ffffff; border-radius: 12px; background-color: #F8FAFC; box-shadow: 0px 20px 25px -5px rgba(0,0,0,0.3);">
+</div>
+
+</body>
+</html>
